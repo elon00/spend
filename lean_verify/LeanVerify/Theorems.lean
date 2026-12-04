@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms spend_reentrancy_blocked
+#print axioms spend_underpaid_rejected
+#print axioms spend_zero_owner_rejected
+#print axioms spend_mint_preserves_cap
+#print axioms spend_mint_conserves_supply_diff
+end LeanVerify
